@@ -40,6 +40,8 @@ rules:
   - clusterconfigurations
   - clusterprofiles
   - clusterprofiles/status
+  - clusterpromotions
+  - clusterpromotions/status
   - clusterreports
   - clustersummaries
   - clustersummaries/status
@@ -62,6 +64,9 @@ rules:
   - eventsources/status
   - eventtriggers
   - eventtriggers/status
+  - healthcheckreports
+  - healthcheckreports/status
+  - healthchecks
   - managementclusterclassifierreports
   - managementclusterclassifiers
   - managementclusterclassifiers/status
